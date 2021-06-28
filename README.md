@@ -1,5 +1,3 @@
-# About
-
 SUITCEYES \( Smart, User-friendly, Interactive, Tactual, Cognition-Enhancer that Yields Extended Sensosphere\) aims to create wearable haptics to interact with people with Deafblindness.
 
 In these pages, you will find the documentation of the developed haptic vest, we call it a HIPI \(Haptic Intelligent Personalised Interface\).
